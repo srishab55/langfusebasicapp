@@ -8,6 +8,7 @@ from dotenv import load_dotenv
 from langfuse import get_client, observe, propagate_attributes
 
 # Load environment variables from .env
+## new comment
 load_dotenv()
 
 # Initialize Langfuse client (v4.7.1 compatible)
